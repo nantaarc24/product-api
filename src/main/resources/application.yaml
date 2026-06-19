@@ -1,0 +1,53 @@
+# Configuración del monitoreo y gestión de la aplicación (Spring Boot Actuator)
+management:
+  endpoint:
+    health:
+      show-details: always
+
+eureka:
+  client:
+    service-url:
+      # Dirección URL del Servidor de Eureka (Service Registry).
+      # Aquí es donde este microservicio irá a registrarse y a buscar las direcciones de otros servicios.
+      defaultZone: https://fer-eureka-server-abeafedsacgufeab.westeurope-01.azurewebsites.net/eureka/
+
+    # Determina si este microservicio debe descargar (traer) localmente la lista de todos
+    # los microservicios registrados en el servidor Eureka.
+    # Se pone en 'true' para que este servicio sepa dónde están los demás sin tener que preguntar al servidor en cada petición.
+    fetch-registry: true
+
+    # Determina si este microservicio debe registrarse a sí mismo en el servidor de Eureka.
+    # Se pone en 'true' para que los demás microservicios del ecosistema puedan encontrarlo y comunicarse con él.
+    register-with-eureka: true
+
+spring:
+  application:
+    name: product-api
+
+  profiles:
+    active: dev
+#  datasource:
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    password: AVNS_8KO4SCltYTEyU-C479R
+#    url: jdbc:mysql://mysql-1106ff48-fertecylab.e.aivencloud.com:16423/defaultdb?ssl-mode=REQUIRED
+#    username: avnadmin
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+#  data:
+#    mongodb:
+#      uri: mongodb+srv://Admin:Admin@cluster0.85xu2nt.mongodb.net/?appName=Cluster0
+#      database: MongoDB
+#
+#    redis:
+#      host: redis-10129.c251.east-us-mz.azure.cloud.redislabs.com
+#      port: 10129
+#      username: default
+#      password: L3PQlfB2JXkWcWmBzUyR4bgP7dAlsZVw
+
+#  cache:
+#    type: redis

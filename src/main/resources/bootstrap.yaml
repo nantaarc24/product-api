@@ -1,0 +1,19 @@
+spring:
+  application:
+    # Es el nombre de este microservicio. El Servidor de Configuración
+    # lo usará para buscar un archivo llamado "product-api.yaml" en GitHub.
+    name: product-api
+
+  profiles:
+    # Indica el entorno en el que estás trabajando (Desarrollo).
+    # El Servidor de Configuración también buscará un archivo llamado "product-api-dev.yaml".
+    active: dev
+
+  cloud:
+    config:
+      # Es la dirección web en Azure donde está corriendo tu Servidor de Configuración.
+      uri: https://fer-config-cye0ajfxh2dzd6fu.westeurope-01.azurewebsites.net/
+
+      # Si está en 'true', la aplicación se apagará de inmediato si no logra
+      # conectarse al Servidor de Configuración al arrancar.
+      fail-fast: true

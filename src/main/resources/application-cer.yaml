@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: product-api
+
+  profiles:
+    active: cer
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    password: AVNS_8KO4SCltYTEyU-C479R
+    url: jdbc:mysql://mysql-1106ff48-fertecylab.e.aivencloud.com:16423/defaultdb?ssl-mode=REQUIRED
+    username: avnadmin
+
+  data:
+    mongodb:
+      uri: mongodb+srv://Admin:Admin@cluster0.85xu2nt.mongodb.net/?appName=Cluster0
+      database: MongoDB
+
+    redis:
+      host: redis-10129.c251.east-us-mz.azure.cloud.redislabs.com
+      port: 10129
+      username: default
+      password: L3PQlfB2JXkWcWmBzUyR4bgP7dAlsZVw
+
+  cache:
+    type: redis
