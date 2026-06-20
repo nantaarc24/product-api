@@ -32,8 +32,8 @@
         <sonar-maven-plugin.version>4.0.0.4121</sonar-maven-plugin.version>
         <jacoco.version>0.8.12</jacoco.version>
         <sonar.host.url>https://sonarcloud.io/</sonar.host.url>
-        <sonar.organization>nantaarc24</sonar.organization>
-        <sonar.projectKey>nantaarc24_product-api</sonar.projectKey>
+        <sonar.organization>Ferk54</sonar.organization>
+        <sonar.projectKey>ferk54_product-api</sonar.projectKey>
         <sonar.projectName>product-api</sonar.projectName>
         <sonar.coverage.jacoco.xmlReportPaths>target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
     </properties>
